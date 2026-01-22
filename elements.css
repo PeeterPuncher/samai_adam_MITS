@@ -1,0 +1,145 @@
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    background: var(--background);
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: var(--primary) var(--background);
+}
+
+.container {
+    width: clamp(300px, 80%, 1200px);
+    margin: auto;
+}
+
+span.highlight {
+    color: var(--primary);
+    font-size: 1.2em;
+}
+
+button {
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 100px;
+    border: none;
+    background-color: var(--primary);
+    color: var(--background);
+    font-size: 1.1em;
+}
+
+button:hover {
+    animation-name: buttonHover;
+    animation-duration: 0.1s;
+    cursor: pointer;
+    filter: brightness(1.2); 
+    transform: scale(1.05);
+}
+
+button:active {
+    animation-name: buttonActive;
+    animation-duration: 0.1s;
+    cursor: pointer;
+    background-color: var(--background); 
+    color: var(--primary);
+    transform: scale(1.05);
+}
+
+.card {
+    margin: auto;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding: 20px;
+    width: 80%;
+    background-color: var(--background);
+    height: 95%;
+    display: flex;
+    flex-direction: column;
+}
+
+.card div {
+    text-align: justify;
+    height: 50%;
+    max-height: 50% !important;
+    overflow: hidden;
+}
+
+.card hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, var(--background), #333, var(--background));
+    width: 100%;
+}
+
+.card img {
+    width: 90%;
+    height: 40%;
+    align-self: center;
+    margin: 0;
+    height: 15vh
+}
+
+.card button {
+    width: min(50%);
+    position: relative !important;
+    left: 25%;
+    margin-top: 1vh;
+}
+
+footer {
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    padding: 1vh;
+    background-color: var(--primary);
+    color: var(--background);
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 5vh;
+    height: fit-content;
+    font-size: 0.8em;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: var(--background);
+  min-width: 130px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+  border-radius: 10px;
+  z-index: 1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+@media (max-width: 768px) {
+ 
+}
+
+@media (max-width: 480px) {
+    footer {
+        grid-template-columns: 1fr;
+    }
+}
+
+@keyframes buttonHover {
+    0% {filter: brightness(1); transform: scale(1);}
+    100% {filter: brightness(1.2); transform: scale(1.05);}
+}
+
+@keyframes buttonActive {
+    0% {background-color: var(--primary); color: var(--background);}
+    100% {background-color: var(--background); color: var(--primary);}
+}

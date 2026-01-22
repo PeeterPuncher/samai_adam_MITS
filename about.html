@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="elements.css">
+    <link rel="stylesheet" href="colors.css">
+    <link rel="stylesheet" href="navbar.css">
+</head>
+
+<style>
+h2 {
+    text-align: center;
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+    width: 100% !important;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    justify-content: center;
+    width: 100%;
+    gap: 30px;
+    align-items: center;
+}
+
+.team-member {
+    text-align: center;
+    width: fit-content;
+    height: fit-content;
+    margin: auto;
+    align-self: center;
+    justify-self: center;
+}
+
+.team-member img {
+    width: clamp(150px, 20%, 300px);
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 100%;
+    border: 3px solid var(--primary);
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.1);
+
+}
+</style>
+
+<body>
+<header>
+    <nav>
+        <div class="logo">BRAND</div>
+
+        <!-- Ez a checkbox irányítja a menü megjelenítését -->
+        <input type="checkbox" id="nav-check">
+
+        <!-- Hamburger gomb -->
+        <div class="nav-btn">
+            <label for="nav-check">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+        </div>
+
+        <!-- Linkek -->
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#products">Products</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="about.html">About Us</a>
+        </div>
+    </nav>
+</header>
+
+<section class="container">
+    <h2><span class="highlight">Meet our team</span></h2>
+    <div class="team-grid">
+
+        <div class="team-member dropdown">
+            <img src="images/wolfgang-hasselmann-P7L5011nD5s-unsplash.jpg" alt="">
+            <h3>John Smith</h3>
+            <h4><span class="highlight">Founder & CEO</span></h4>
+            <p class="dropdown-content">
+                John is the driving force behind the company. With a deep understanding of AI's transformative potential, he founded the company to create solutions that make a positive impact on society. John's commitment to ethical AI and his visionary leadership inspire the entire team.
+            </p>
+        </div>
+
+        <div class="team-member dropdown">
+            <img src="images/ray-hennessy-xUUZcpQlqpM-unsplash.jpg" alt="">
+            <h3>John Smith</h3>
+            <h4><span class="highlight">Founder & CEO</span></h4>
+            <p class="dropdown-content">
+                John is the driving force behind the company. With a deep understanding of AI's transformative potential, he founded the company to create solutions that make a positive impact on society. John's commitment to ethical AI and his visionary leadership inspire the entire team.
+            </p>
+        </div>
+
+        <div class="team-member dropdown">
+            <img src="images/kote-puerto-so5nsYDOdxw-unsplash.jpg" alt="">
+            <h3>John Smith</h3>
+            <h4><span class="highlight">Founder & CEO</span></h4>
+            <p class="dropdown-content">
+                John is the driving force behind the company. With a deep understanding of AI's transformative potential, he founded the company to create solutions that make a positive impact on society. John's commitment to ethical AI and his visionary leadership inspire the entire team.
+            </p>
+        </div>
+
+        <div class="team-member dropdown">
+            <img src="images/gary-bendig-6GMq7AGxNbE-unsplash.jpg" alt="">
+            <h3>John Smith</h3>
+            <h4><span class="highlight">Founder & CEO</span></h4>
+            <p class="dropdown-content">
+                John is the driving force behind the company. With a deep understanding of AI's transformative potential, he founded the company to create solutions that make a positive impact on society. John's commitment to ethical AI and his visionary leadership inspire the entire team.
+            </p>
+        </div>
+
+        <div class="team-member dropdown">
+            <img src="images/camilo-fierro-z7rcwqCi77s-unsplash.jpg" alt="">
+            <h3>John Smith</h3>
+            <h4><span class="highlight">Founder & CEO</span></h4>
+            <p class="dropdown-content">
+                John is the driving force behind the company. With a deep understanding of AI's transformative potential, he founded the company to create solutions that make a positive impact on society. John's commitment to ethical AI and his visionary leadership inspire the entire team.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <h2><span class="highlight">Our Core Values</span></h2>
+    <ol>
+        <li>
+            <h3>Innovation</h3>
+            <p>
+                We believe in the relentless pursuit of innovation. We constantly challenge the status quo and seek creative solutions to complex problems.
+            </p>
+        </li>
+        <li>
+            <h3>Ethical AI</h3>
+            <p>
+                We believe in the relentless pursuit of innovation. We constantly challenge the status quo and seek creative solutions to complex problems.
+            </p>
+        </li>
+        <li>
+            <h3>Innovation</h3>
+            <p>
+                We believe in the relentless pursuit of innovation. We constantly challenge the status quo and seek creative solutions to complex problems.
+            </p>
+        </li>
+        <li>
+            <h3>Innovation</h3>
+            <p>
+                We believe in the relentless pursuit of innovation. We constantly challenge the status quo and seek creative solutions to complex problems.
+            </p>
+        </li>
+        <li>
+            <h3>Innovation</h3>
+            <p>
+                We believe in the relentless pursuit of innovation. We constantly challenge the status quo and seek creative solutions to complex problems.
+            </p>
+        </li>
+        <li>
+            <h3>Innovation</h3>
+            <p>
+                We believe in the relentless pursuit of innovation. We constantly challenge the status quo and seek creative solutions to complex problems.
+            </p>
+        </li>
+    </ol>
+</section>
+
+<footer>
+    <p>© 2023 BrandName. All rights reserved.</p>
+    <p>+1 (555) 123-4567</p>
+    <p>contact@brandname.com</p>
+</footer>
+</body>
+</html>

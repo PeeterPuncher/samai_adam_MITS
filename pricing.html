@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="elements.css">
+    <link rel="stylesheet" href="colors.css">
+    <link rel="stylesheet" href="navbar.css">
+</head>
+
+<style>
+h3 {
+    text-align: center;
+    margin-top: 2vh;
+}
+h4 {
+    text-align: center;
+    margin-top: 1vh;
+}
+
+a.more-button {
+    width: 100%;
+    text-decoration: none;
+    display: flex; 
+    justify-content: center; 
+    align-items: center
+}
+
+#products {
+    height: fit-content;
+    width: 95vw;
+    grid-row-gap: 5vh;
+    margin: auto;
+    z-index: 0;
+    padding-bottom: 5vh;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+    
+}
+
+.carousel-body {
+    display: flex;
+    flex-direction: row;
+    width: 285vw;
+    justify-content: center;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding-bottom: 2vh;
+}
+
+.carousel-link {
+    width: 95vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 12vh;
+}
+
+.carousel-link>a>button {
+    font-size: 3rem;
+    color: var(--primary);
+    background: none;
+}
+
+.carousel-link>a>button:active {
+    font-size: 3rem;
+    color: var(--primary);
+    background: none;
+    animation: none;
+}
+
+.card {
+    max-width: 60vw;
+    height: 70vh;
+    font-size: calc(14px + 0.35vw);
+}
+
+.card h3:nth-last-child(1) {
+    text-align: center;
+    margin-bottom: auto;
+}
+
+.splash-art {
+    background: url('illustrations/undraw_traveling_yhxq.svg') no-repeat center;
+    background-size: contain;
+    height: 40vh;
+    width: min(90%, 800px);
+    margin: auto;
+    margin-top: 5vh;
+}
+
+@media (max-width: 1024px) {
+    #products {
+        grid-template-columns: 1fr;
+    }
+
+    
+    .products-buttons {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+<body>
+<header>
+    <nav>
+        <div class="logo">BRAND</div>
+
+        <!-- Ez a checkbox irányítja a menü megjelenítését -->
+        <input type="checkbox" id="nav-check">
+
+        <!-- Hamburger gomb -->
+        <div class="nav-btn">
+            <label for="nav-check">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+        </div>
+
+        <!-- Linkek -->
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#products">Products</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="about.html">About Us</a>
+        </div>
+    </nav>
+</header>
+
+<section>
+    <h3 style="font-size: 1.5em;"><span class="highlight">Pricing</span> is based on usage per second.</h3>
+    <h4 style="font-size: 1.2em;">Same price for everyone, no different tiers or hidden costs</h4>
+
+    <div class="splash-art"></div>
+
+    <div id="products">
+        <div class="carousel-body">
+
+            <div id="ChatterBlast" class="carousel-link">
+                <a href="#MindReader" style="margin-left: auto;"><button><</button></a>
+                <div class="card">
+                    <h3><span class="highlight">ChatterBlast</span><br>Chat API</h3>
+                    <img src="illustrations/undraw_chat_re_re1u.svg" alt="">
+
+                    <div>
+                        <p>
+                            Create seamless, personalized conversations with your audience, and watch customer satisfaction soar.
+                        </p>
+                        <ul>
+                            <li>Conversational AI</li>
+                            <li>Customizable</li>
+                            <li>Natural Language Processing</li>
+                            <li>Secure Data Processing</li>
+                        </ul>
+                    </div>
+                    
+                    <h3><span class="highlight">$ 0.0015</span> per second</h3>
+                    <hr>
+                    <a href="pricing.html"><button>Purchase</button></a>
+                </div>
+                <a href="#DreamWeaver" style="margin-right: auto;"><button>></button></a>
+            </div>
+
+            <div id="DreamWeaver" class="carousel-link">
+                <a href="#ChatterBlast" style="margin-left: auto;"><button><</button></a>
+                <div class="card">
+                    <h3><span class="highlight">DreamWeaver</span><br>Image Generation API</h3>
+                    <img src="illustrations/undraw_images_re_0kll.svg" alt="">
+
+                    <div>
+                        <p>
+                            Bring your creativity to life, and explore the endless possibilities of <span class="highlight">AI</span>-generated imagery.
+                        </p>
+                        <ul>
+                            <li>Fully Customizable</li>
+                            <li>Variety of Styles</li>
+                            <li>High Resolution</li>
+                            <li>Batch Processing</li>
+                        </ul>
+                    </div>
+                    
+                    <h3><span class="highlight">$ 0.0500</span> per second</h3>
+                    <hr>
+                    <a href=""><button>Purchase</button></a>
+                </div>
+                <a href="#MindReader" style="margin-right: auto;"><button>></button></a>
+            </div>
+
+            <div id="MindReader" class="carousel-link">
+                <a href="#DreamWeaver" style="margin-left: auto;"><button><</button></a>
+                <div class="card">
+                    <h3><span class="highlight">MindReader</span><br>Image Recognition API</h3>
+                    <img src="illustrations/undraw_optimize_image_re_3tb1.svg" alt="">
+                    <div>
+                        <p>
+                            Enhance your decision-making, streamline workflows, and revolutionize your understanding of visual content.
+                        </p>
+                        <ul>
+                            <li>Object Recognition</li>
+                            <li>Scene Recognition</li>
+                            <li>Text Detection</li>
+                            <li>Face Recognition</li>
+                        </ul>
+                    </div>
+
+                    <h3><span class="highlight">$ 0.0350</span> per second</h3>
+                    <hr>
+                    <a href="pricing.html"><button>Purchase</button></a>
+                </div>
+                <a href="#ChatterBlast" style="margin-right: auto;"><button>></button></a>
+            </div>
+        </div>
+    </div>
+
+</section>
+<footer>
+    <p>© 2023 BrandName. All rights reserved.</p>
+    <p>+1 (555) 123-4567</p>
+    <p>contact@brandname.com</p>
+</footer>
+</body>
+</html>

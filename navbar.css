@@ -1,0 +1,155 @@
+
+@import url('./colors.css');
+
+body {
+    font-family:  Arial, Helvetica, sans-serif;;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background);
+}
+
+header {
+    position: sticky !important;
+    top: 0%;
+    z-index: 3;
+}
+
+nav {
+    background-color: var(--primary);
+    color: white;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    position: relative;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* A menü listája */
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    height: 3vh;
+    align-items: center;
+    vertical-align: middle;
+    text-decoration: none;
+}
+
+.nav-links a li {
+
+
+}
+
+.nav-links a {
+    padding: 10px;
+    height: 100%;
+    border-radius: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    transition: color 0.3s;
+    text-align: center;
+    margin: 0 10px;
+}
+
+.nav-links a:hover{
+    background-color: var(--background);
+    color: var(--primary);
+}
+
+#nav-check {
+    display: none;
+}
+
+
+.nav-btn {
+    display: none;
+}
+
+/* Reszponzív beállítások mobilszámára */
+@media (max-width: 768px) {
+    .nav-btn {
+        display: inline-block;
+        cursor: pointer;
+    }
+
+    /* Hamburger ikon rajzolása CSS-szel */
+    .nav-btn label {
+        display: inline-block;
+        width: 30px;
+        height: 30px;
+        padding: 5px;
+    }
+
+    .nav-btn label span {
+        display: block;
+        width: 25px;
+        height: 3px;
+        background-color: white;
+        margin: 5px 0;
+        transition: 0.3s;
+    }
+
+    /* A menü listájának átalakítása mobil nézetre */
+    .nav-links {
+        position: absolute;
+        display: block;
+        width: 100%;
+        background-color: var(--primary);
+        height: 0px; /* Alaphelyzetben rejtve */
+        transition: all 0.3s ease-in;
+        overflow-y: hidden;
+        top: 60px;
+        left: 0;
+        z-index: 10;
+    }
+
+    .nav-links a {
+        width: 80%;
+        margin: auto;
+        padding: 15px 0;
+        height: 3vh;
+    }
+
+    /* Amikor a checkbox be van pipálva (le van nyitva a menü) */
+    #nav-check:checked ~ .nav-links {
+        animation-name: dropdown;
+        animation-duration: 0.5s;
+        overflow-y: auto;
+        overflow-x: hidden;
+        height: 35vh;;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+
+
+    /* Opcionális: Hamburger ikon animálása (X alak) */
+    #nav-check:checked ~ .nav-btn label span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    #nav-check:checked ~ .nav-btn label span:nth-child(2) {
+        opacity: 0;
+    }
+    #nav-check:checked ~ .nav-btn label span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}
+
+@keyframes dropdown {
+    0% {height: 0px;}
+    100% {height: 35vh;}
+}

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="elements.css">
+    <link rel="stylesheet" href="colors.css">
+    <link rel="stylesheet" href="navbar.css">
+</head>
+<body>
+<style>
+
+h1 {
+    position: relative;
+    top: 20%;
+    margin-right: 15%;
+    float: right;
+    text-align: right;
+    background-color: var(--background);
+    width: fit-content;
+    border-radius: 50px;
+    padding: 20px;
+}
+h1 span {
+    font-size: 2em;
+    color: var(--primary);
+}
+
+h2 {
+    position: absolute;
+    top: 50%;
+    right: 10%;
+    margin: 0;
+    text-align: right;
+
+}
+
+.landing {
+    width: 100%;
+    height: calc(80vh - 60px);
+    background-image: url(illustrations/undraw_web_devices_re_m8sc.svg);
+    background-repeat: no-repeat;
+    background-position: left;
+    background-size: 50%;
+}
+
+.landing p {
+    font-size: 1.25em;
+    position: absolute;
+    top: 70%;
+    right: 10%;
+    margin: 0;
+    text-align: right;
+    width: 55%;
+}
+
+.landing .background {
+    border-bottom-right-radius: 100%;
+    background-color: var(--primary);
+    z-index: -1;
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    height: 800px; 
+    width: 50%;
+}
+
+.more {
+    color: var(--background);
+    background-color: var(--primary);
+    text-align: center;
+    width: 100%;
+    height: 5vh;
+    border-radius: 5vh;
+    align-self: center;
+    width: min(80%, 400px);
+    margin: auto;
+    margin-top: 10vh;
+}
+
+.more h3 {
+    margin: auto;
+}
+
+
+a.more-button {
+    width: 100%;
+    text-decoration: none;
+    display: flex; 
+    justify-content: center; 
+    align-items: center
+}
+
+#products {
+    height: fit-content;
+    width: min(90%, 1600px);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-row-gap: 5vh;
+    margin: auto;
+    margin-top: 10vh;
+    z-index: -10;
+    padding-bottom: 5vh;
+}
+
+.products-buttons {
+    height: fit-content;
+    width: min(90%, 1000px);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column-gap: 5vw;
+    justify-content: center;
+    margin: auto;
+}
+
+.products-buttons a {
+    width: min(80%, 400px);
+    margin: auto;
+    margin-top: 5vh;
+}
+
+.products-buttons a button {
+    width: 100%;
+}
+
+@media (max-width: 1024px) {
+    #products {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .landing {
+        background-size: contain;
+    }
+
+    .landing p {
+        text-align: justify;
+        font-size: 1em;
+        left: 10%;
+        width: 80%;
+        top: 78%;
+    }
+
+    .landing .background {
+        height: 30%;
+        top: 30%;
+        width: 100%;
+        left: 0%;
+        border-radius: 50%;
+    }
+
+    .products-buttons {
+        grid-template-columns: 1fr;
+    }
+
+       h1 {
+        top: 5%;
+        margin: 0;
+        text-align: center;
+        width: 90%;
+        right: 0%;
+        left: 0%;
+        align-self: center;
+    }
+    h1 span {
+        font-size: 1.5em;
+        color: var(--primary);
+    }
+
+    h2 {
+        top: 70%;
+        text-align: center;
+        right: 0%;
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 360px) {
+    .more {
+        margin-top: 12vh;
+    }
+
+    .landing p {
+        top: 75%
+    }
+
+    h2 {
+        top: 65%
+    }
+}
+
+</style>
+<header>
+    <nav>
+        <div class="logo">BRAND</div>
+
+        <!-- Ez a checkbox irányítja a menü megjelenítését -->
+        <input type="checkbox" id="nav-check">
+
+        <!-- Hamburger gomb -->
+        <div class="nav-btn">
+            <label for="nav-check">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+        </div>
+
+        <!-- Linkek -->
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#products">Products</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="about.html">About Us</a>
+        </div>
+    </nav>
+</header>
+
+<section>
+    <div class="landing">
+        <h1><span>BrandName</span><br><span class="highlight">AI</span> Driven APIs</h1>
+        <h2>Powered by cutting-edge <span class="highlight">AI technology</span></h2>
+        <p>
+            Elevate your customer interactions with our <span class="highlight">AI</span> Chat Bot Service. 
+            Harness the power of <span class="highlight">AI</span> to generate images for marketing, design, and more.
+        </p>
+    
+        <div class="background"></div>
+    </div>
+
+    <a href="#products" class="more-button">
+        <button class="more">
+            <h3>Learn more!</h3>
+        </button>
+    </a>
+</section>
+
+<section>
+    <div id="products">
+
+        <div class="card">
+            <h3><span class="highlight">ChatterBlast</span><br>Chat API</h3>
+            <img src="illustrations/undraw_chat_re_re1u.svg" alt="">
+
+            <div>
+                <p>
+                Create seamless, personalized conversations with your audience, and watch customer satisfaction soar.
+                </p>
+                <ul>
+                    <li>Conversational AI</li>
+                    <li>Customizable</li>
+                    <li>Natural Language Processing</li>
+                    <li>Secure Data Processing</li>
+                </ul>
+            </div>
+            
+            <hr>
+            <a href="pricing.html"><button>Learn more</button></a>
+        </div>
+
+        <div class="card">
+            <h3><span class="highlight">DreamWeaver</span><br>Image Generation API</h3>
+            <img src="illustrations/undraw_images_re_0kll.svg" alt="">
+
+            <div>
+                <p>
+                    Bring your creativity to life, and explore the endless possibilities of <span class="highlight">AI</span>-generated imagery.
+                </p>
+                <ul>
+                    <li>Fully Customizable</li>
+                    <li>Variety of Styles</li>
+                    <li>High Resolution</li>
+                    <li>Batch Processing</li>
+                </ul>
+            </div>
+            
+            <hr>
+            <a href="pricing.html"><button>Learn more</button></a>
+        </div>
+
+        <div class="card">
+            <h3><span class="highlight">MindReader</span><br>Image Recognition API</h3>
+            <img src="illustrations/undraw_optimize_image_re_3tb1.svg" alt="">
+            <div>
+                <p>
+                    Enhance your decision-making, streamline workflows, and revolutionize your understanding of visual content.
+                </p>
+                <ul>
+                    <li>Object Recognition</li>
+                    <li>Scene Recognition</li>
+                    <li>Text Detection</li>
+                    <li>Face Recognition</li>
+                </ul>
+            </div>
+
+            <hr>
+            <a href="pricing.html"><button>Learn more</button></a>
+        </div>
+    </div>
+
+    <div class="products-buttons">
+        <a href="pricing.html"><button>See Pricing</button></a>
+        <a href="about.html"><button>About us</button></a>
+    </div>
+</section>
+    
+<footer>
+    <p>© 2023 BrandName. All rights reserved.</p>
+    <p>+1 (555) 123-4567</p>
+    <p>contact@brandname.com</p>
+</footer>
+</body>
+</html>
